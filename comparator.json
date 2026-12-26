@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Showcase32",
+  "solution_module": "Showcase32_WithProofs",
+  "theorem_names": [
+    "Tammes32.tammes_32_points"
+  ],
+  "definition_names": [
+    "Tammes32.Point",
+    "Tammes32.IsConfiguration",
+    "Tammes32.angularDistance",
+    "Tammes32.leastDistance",
+    "Tammes32.IsContact",
+    "Tammes32.Congruent",
+    "Tammes32.IsUniqueMaximizer",
+    "Tammes32.inDegrees",
+    "Tammes32.X₀",
+    "Tammes32.contacts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
